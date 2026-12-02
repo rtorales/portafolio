@@ -9,6 +9,7 @@ Este sitio es el portafolio profesional, currículum y punto de contacto de Rica
 - [Portafolio profesional](https://ricardotorales.com/): Perfil completo con experiencia, competencias, formación, certificaciones y proyectos.
 - [CV en PDF](https://ricardotorales.com/CV_Ricardo_Torales.pdf): Currículum descargable actualizado.
 - [LinkedIn](https://www.linkedin.com/in/ricardo-torales): Trayectoria profesional y certificaciones con sus credenciales verificables.
+- [Código de ética](https://ricardotorales.com/etica/): Código de ética profesional como líder de TI, con la integridad por encima de la conveniencia: veracidad en los reportes, independencia frente a proveedores (sin comisiones), custodia de datos y accesos, uso responsable de la IA, respeto por las personas, cuidado del presupuesto y procedimiento ante conflictos de interés.
 
 ## Servicios de consultoría
 
